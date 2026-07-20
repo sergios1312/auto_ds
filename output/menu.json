@@ -1,0 +1,243 @@
+{
+  "links": {
+    "After-Sales Service Platform": "https://dealersystem-abroad.dji.com/en/UserCenter/Index",
+    "Home": "https://dealersystem-abroad.dji.com/en/UserCenter/Index",
+    "Announcement": "https://dealersystem-abroad.dji.com/en/News/Index",
+    "Tools": "https://dealersystem-abroad.dji.com/en/Tools/Index",
+    "My Accout": "https://dealersystem-abroad.dji.com/en/UserCenter/Index",
+    "My Case": "https://dealersystem-abroad.dji.com/en/UserCenter/MyCase",
+    "Logout": "https://dealersystem-abroad.dji.com/en/Home/Logout",
+    "Home Page": "https://dealersystem-abroad.dji.com/en/UserCenter/Index",
+    "My Profile": "https://dealersystem-abroad.dji.com/en/UserCenter/MyInformation",
+    "Credit Trading Details": "https://dealersystem-abroad.dji.com/en/UserCenter/QuotaDetailsInfo",
+    "Repair Order": "https://dealersystem-abroad.dji.com/en/UserCenter/RepairApplication",
+    "Spare Parts Purchase": "https://dealersystem-abroad.dji.com/en/UserCenter/Accessories",
+    "Technical Support / Case Report": "https://dealersystem-abroad.dji.com/en/UserCenter/Consult",
+    "Repair / Shipping Registration": "https://dealersystem-abroad.dji.com/en/UserCenter/RepairJump",
+    "Local Repair Case Register": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairJump",
+    "Supplement Order Management": "https://dealersystem-abroad.dji.com/en/Stock/SupplementForm",
+    "Import Task List": "https://dealersystem-abroad.dji.com/en/Stock/ImportTaskList",
+    "Export Task List": "https://dealersystem-abroad.dji.com/en/Stock/DownloadTaskList",
+    "Change Password": "https://dealersystem-abroad.dji.com/en/UserCenter/ChangePassword",
+    "More": "https://dealersystem-abroad.dji.com/en/UserCenter/MyCase",
+    "FWRC260523000111": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?CASEID=FWRC260523000111&&Type=0",
+    "FWRC250708000304": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?CASEID=FWRC250708000304&&Type=0",
+    "FWRC250310000324": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?CASEID=FWRC250310000324&&Type=0",
+    "FWRC250214000358": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?CASEID=FWRC250214000358&&Type=0",
+    "FWRC250213000183": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?CASEID=FWRC250213000183&&Type=0",
+    "FWRC250105000098": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?CASEID=FWRC250105000098&&Type=0",
+    "CAS-33328314-S3T3R8": "https://dealersystem-abroad.dji.com/en/UserCenter/CaseInfo?CASEID=CAS-33328314-S3T3R8&&Type=0",
+    "CAS-33277456-P4X2Y5": "https://dealersystem-abroad.dji.com/en/UserCenter/CaseInfo?CASEID=CAS-33277456-P4X2Y5&&Type=0",
+    "Consumer Drone Repair Guide": "https://dealersystem-abroad.dji.com/en/News/NewsInfo?tid=&nid=c72f30e3-b1c8-47b0-90c0-74a742f8e2f9",
+    "Privacy Policy": "https://www.dji.com/policy",
+    "Cookie Preferences": "https://www.dji.com/policy",
+    "Cookie Policy": "https://www.dji.com/policy",
+    "FWRC260529000211": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?hideBack=1&CASEID=FWRC260529000211&Type=0",
+    "FWRC260528000184": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?hideBack=1&CASEID=FWRC260528000184&Type=0",
+    "FWRC260528000181": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?hideBack=1&CASEID=FWRC260528000181&Type=0",
+    "FWRC260528000179": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?hideBack=1&CASEID=FWRC260528000179&Type=0",
+    "FWRC260528000176": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?hideBack=1&CASEID=FWRC260528000176&Type=0",
+    "FWRC260528000171": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?hideBack=1&CASEID=FWRC260528000171&Type=0",
+    "FWRC260528000162": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?hideBack=1&CASEID=FWRC260528000162&Type=0",
+    "FWRC260528000151": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?hideBack=1&CASEID=FWRC260528000151&Type=0",
+    "FWRC260528000150": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?hideBack=1&CASEID=FWRC260528000150&Type=0",
+    "CAS-33276367-S3W5V5": "https://dealersystem-abroad.dji.com/en/UserCenter/CaseInfo?hideBack=1&CASEID=CAS-33276367-S3W5V5&Type=0",
+    "FWRC260527000162": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?hideBack=1&CASEID=FWRC260527000162&Type=0",
+    "FWRC260527000151": "https://dealersystem-abroad.dji.com/en/UserCenter/LocalRepairInfo?hideBack=1&CASEID=FWRC260527000151&Type=0",
+    "CAS-33218956-X1Y8N0": "https://dealersystem-abroad.dji.com/en/UserCenter/CaseInfo?hideBack=1&CASEID=CAS-33218956-X1Y8N0&Type=0"
+  },
+  "grouped": {
+    "UserCenter": [
+      [
+        "After-Sales Service Platform",
+        "/en/UserCenter/Index"
+      ],
+      [
+        "Home",
+        "/en/UserCenter/Index"
+      ],
+      [
+        "My Accout",
+        "/en/UserCenter/Index"
+      ],
+      [
+        "My Case",
+        "/en/UserCenter/MyCase"
+      ],
+      [
+        "Home Page",
+        "/en/UserCenter/Index"
+      ],
+      [
+        "My Profile",
+        "/en/UserCenter/MyInformation"
+      ],
+      [
+        "Credit Trading Details",
+        "/en/UserCenter/QuotaDetailsInfo"
+      ],
+      [
+        "Repair Order",
+        "/en/UserCenter/RepairApplication"
+      ],
+      [
+        "Spare Parts Purchase",
+        "/en/UserCenter/Accessories"
+      ],
+      [
+        "Technical Support / Case Report",
+        "/en/UserCenter/Consult"
+      ],
+      [
+        "Repair / Shipping Registration",
+        "/en/UserCenter/RepairJump"
+      ],
+      [
+        "Local Repair Case Register",
+        "/en/UserCenter/LocalRepairJump"
+      ],
+      [
+        "Change Password",
+        "/en/UserCenter/ChangePassword"
+      ],
+      [
+        "More",
+        "/en/UserCenter/MyCase"
+      ],
+      [
+        "FWRC260523000111",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC250708000304",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC250310000324",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC250214000358",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC250213000183",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC250105000098",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "CAS-33328314-S3T3R8",
+        "/en/UserCenter/CaseInfo"
+      ],
+      [
+        "CAS-33277456-P4X2Y5",
+        "/en/UserCenter/CaseInfo"
+      ],
+      [
+        "FWRC260529000211",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC260528000184",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC260528000181",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC260528000179",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC260528000176",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC260528000171",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC260528000162",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC260528000151",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC260528000150",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "CAS-33276367-S3W5V5",
+        "/en/UserCenter/CaseInfo"
+      ],
+      [
+        "FWRC260527000162",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "FWRC260527000151",
+        "/en/UserCenter/LocalRepairInfo"
+      ],
+      [
+        "CAS-33218956-X1Y8N0",
+        "/en/UserCenter/CaseInfo"
+      ]
+    ],
+    "News": [
+      [
+        "Announcement",
+        "/en/News/Index"
+      ],
+      [
+        "Consumer Drone Repair Guide",
+        "/en/News/NewsInfo"
+      ]
+    ],
+    "Tools": [
+      [
+        "Tools",
+        "/en/Tools/Index"
+      ]
+    ],
+    "Home": [
+      [
+        "Logout",
+        "/en/Home/Logout"
+      ]
+    ],
+    "Stock": [
+      [
+        "Supplement Order Management",
+        "/en/Stock/SupplementForm"
+      ],
+      [
+        "Import Task List",
+        "/en/Stock/ImportTaskList"
+      ],
+      [
+        "Export Task List",
+        "/en/Stock/DownloadTaskList"
+      ]
+    ],
+    "(raíz)": [
+      [
+        "Privacy Policy",
+        "/policy"
+      ],
+      [
+        "Cookie Preferences",
+        "/policy"
+      ],
+      [
+        "Cookie Policy",
+        "/policy"
+      ]
+    ]
+  }
+}
